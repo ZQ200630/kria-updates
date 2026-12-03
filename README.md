@@ -3,12 +3,17 @@
 This repository is the intended public distribution point for verified
 updates to Kria Remote Control and the Kria board application platform.
 
-**Status: desktop preview installers are available.** Download
-[Kria Remote Control 1.0.0 Preview 1](https://github.com/ZQ200630/kria-updates/releases/tag/desktop-v1.0.0-preview.1).
-The preview includes Linux, Windows, and macOS installers, but native Windows
-and macOS operation and platform code signing remain unverified. Online and
-offline update distribution is still being validated; the preview does not
-yet have a production update feed.
+**Desktop preview:** [Kria Remote Control 1.0.1](https://github.com/ZQ200630/kria-updates/releases/tag/desktop-stable)
+includes Linux, Windows, and macOS installers plus signed online and offline
+updates from the 1.0.0 preview. The `desktop-stable` tag is the update address
+embedded in 1.0.0; this release is still explicitly a preview. The Linux online
+check/download and offline update of a disposable AppImage passed. Native Windows
+and macOS operation and platform code signing remain unverified.
+
+**Board updates:** [App Manager 1.0.1](https://github.com/ZQ200630/kria-updates/releases/tag/board-manager-v1.0.1)
+and [FMC01-BASIC / FMC01-PAM 1.0.1](https://github.com/ZQ200630/kria-updates/releases/tag/board-apps-v1.0.1)
+have been signed and installed on the test board. Consult each release for its
+exact compatibility and validation limits.
 
 Future releases can include platform-specific desktop updates and compatible
 board App Manager or managed App packages. Each release must
