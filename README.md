@@ -10,6 +10,10 @@ embedded in 1.0.0; this release is still explicitly a preview. The Linux online
 check/download and offline update of a disposable AppImage passed. Native Windows
 and macOS operation and platform code signing remain unverified.
 
+**Linux warning:** the 1.0.0 and 1.0.1 Linux builds do not start on Ubuntu 22.04
+because they were built against a newer glibc. Do not install them on Ubuntu
+22.04. A compatible replacement is being prepared.
+
 **Board updates:** [App Manager 1.0.1](https://github.com/ZQ200630/kria-updates/releases/tag/board-manager-v1.0.1)
 and [FMC01-BASIC / FMC01-PAM 1.0.1](https://github.com/ZQ200630/kria-updates/releases/tag/board-apps-v1.0.1)
 have been signed and installed on the test board. Consult each release for its
